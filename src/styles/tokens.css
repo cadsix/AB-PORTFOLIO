@@ -1,0 +1,105 @@
+/* ==========================================================================
+   DESIGN TOKENS — Single Source of Truth
+   All colors, surfaces, borders, gradients, typography, radii, shadows, and
+   layout dimensions live here. Components must reference semantic Tailwind
+   tokens or CSS variables — never raw hex codes.
+   ========================================================================== */
+
+:root {
+  /* ---- Surfaces & Backgrounds ---- */
+  --color-canvas: #ffffff;
+  --color-surface-elevated: #ffffff;
+  --color-surface-card: #f3f3f3;
+  --color-surface-subtle: #f7f7f8;
+  --color-surface-nav-start: rgba(196, 192, 192, 0.4);
+  --color-surface-nav-end: rgba(196, 192, 192, 0.2);
+
+  /* ---- Ink / Typography Colors ---- */
+  --color-ink-primary: #181d27;
+  --color-ink-strong: #000000;
+  --color-ink-secondary: #4f4f4f;
+  --color-ink-muted: #636363;
+  --color-ink-quote-mark: #c8c8c8;
+  --color-ink-inverse: #ffffff;
+
+  /* ---- Borders & Dividers ---- */
+  --color-border-subtle: #e5e7eb;
+  --color-border-default: #d9d9d9;
+  --color-border-strong: #000000;
+  --color-border-glass: rgba(255, 255, 255, 0.45);
+
+  /* ---- Interactive / Button Tokens ---- */
+  --color-action-primary-bg: #000000;
+  --color-action-primary-bg-hover: #181d27;
+  --color-action-primary-fg: #ffffff;
+
+  --color-action-secondary-bg: transparent;
+  --color-action-secondary-bg-hover: #f5f5f5;
+  --color-action-secondary-fg: #181d27;
+  --color-action-secondary-border: #d9d9d9;
+
+  --color-action-footer-start: #494545;
+  --color-action-footer-end: #626161;
+  --color-action-footer-border: #000000;
+  --color-action-footer-fg: #ffffff;
+
+  /* ---- Indicators & Status ---- */
+  --color-dot-active: #181d27;
+  --color-dot-inactive: #d1d5db;
+  --color-status-available: #22c55e;
+  --color-status-available-glow: rgba(34, 197, 94, 0.35);
+
+  /* ---- Brand & Icon Accent Tokens (used by SVG brand marks) ---- */
+  --color-brand-olive-gold: #c9b82a;
+  --color-brand-olive-green: #1f5c3a;
+  --color-brand-olive-teal: #184e4a;
+  --color-brand-figma-red: #f24e1e;
+  --color-brand-figma-peach: #ff7262;
+  --color-brand-figma-purple: #a259ff;
+  --color-brand-figma-blue: #1abcfe;
+  --color-brand-figma-green: #0acf83;
+  --color-brand-webflow: #146ef5;
+  --color-brand-jira-light: #2684ff;
+  --color-brand-jira-dark: #0052cc;
+  --color-brand-slack-blue: #36c5f0;
+  --color-brand-slack-green: #2eb67d;
+  --color-brand-slack-yellow: #ecb22e;
+  --color-brand-slack-red: #e01e5a;
+  --color-footer-icon-rose: #e67e80;
+  --color-footer-icon-amber: #f2c97d;
+  --color-footer-icon-lavender: #c9b8e8;
+  --color-footer-icon-bg: #f4f4f6;
+  --color-plane-light: #c8c8cc;
+  --color-plane-mid: #9a9aa0;
+  --color-plane-dark: #6f6f76;
+
+  /* ---- Radii ---- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* ---- Layout Widths ---- */
+  --container-max: 1120px;
+  --container-nav: 848px;
+  --container-hero-copy: 672px;
+
+  /* ---- Shadows ---- */
+  --shadow-nav: 0 4px 24px rgba(0, 0, 0, 0.04);
+  --shadow-icon: 0 2px 12px rgba(24, 29, 39, 0.06);
+  --shadow-card-hover: 0 16px 40px rgba(24, 29, 39, 0.08);
+  --shadow-footer-cta: 0 8px 24px rgba(0, 0, 0, 0.14);
+
+  /* ---- Gradients ---- */
+  --gradient-nav-glass: linear-gradient(
+    180deg,
+    var(--color-surface-nav-start) 0%,
+    var(--color-surface-nav-end) 100%
+  );
+  --gradient-footer-cta: linear-gradient(
+    90deg,
+    var(--color-action-footer-start) 0%,
+    var(--color-action-footer-end) 100%
+  );
+}

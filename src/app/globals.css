@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+/* ==========================================================================
+   TAILWIND THEME BINDINGS
+   Maps semantic design tokens from tokens.css into Tailwind utility classes.
+   ========================================================================== */
+
+@theme inline {
+  /* Fonts */
+  --font-sans: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+  --font-accent: var(--font-afacad), "Afacad", system-ui, sans-serif;
+
+  /* Surfaces */
+  --color-canvas: var(--color-canvas);
+  --color-surface-elevated: var(--color-surface-elevated);
+  --color-surface-card: var(--color-surface-card);
+  --color-surface-subtle: var(--color-surface-subtle);
+
+  /* Ink */
+  --color-ink-primary: var(--color-ink-primary);
+  --color-ink-strong: var(--color-ink-strong);
+  --color-ink-secondary: var(--color-ink-secondary);
+  --color-ink-muted: var(--color-ink-muted);
+  --color-ink-quote: var(--color-ink-quote-mark);
+  --color-ink-inverse: var(--color-ink-inverse);
+
+  /* Borders */
+  --color-border-subtle: var(--color-border-subtle);
+  --color-border-default: var(--color-border-default);
+  --color-border-strong: var(--color-border-strong);
+
+  /* Actions */
+  --color-action-primary: var(--color-action-primary-bg);
+  --color-action-primary-hover: var(--color-action-primary-bg-hover);
+  --color-action-primary-fg: var(--color-action-primary-fg);
+  --color-action-secondary-hover: var(--color-action-secondary-bg-hover);
+  --color-action-secondary-fg: var(--color-action-secondary-fg);
+  --color-action-secondary-border: var(--color-action-secondary-border);
+
+  /* Status & Dots */
+  --color-dot-active: var(--color-dot-active);
+  --color-dot-inactive: var(--color-dot-inactive);
+  --color-status-available: var(--color-status-available);
+
+  /* Radii */
+  --radius-card: var(--radius-lg);
+  --radius-showcase: var(--radius-xl);
+  --radius-cta: var(--radius-md);
+}
+
+/* ==========================================================================
+   BASE STYLES
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   COMPONENT SURFACE UTILITIES
+   ========================================================================== */
+
+.nav-glass-pill {
+  background: var(--gradient-nav-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: var(--shadow-nav);
+  border: 1px solid var(--color-border-glass);
+}
+
+.footer-cta-surface {
+  background: var(--gradient-footer-cta);
+  border: 1.6px solid var(--color-action-footer-border);
+  color: var(--color-action-footer-fg);
+  box-shadow: var(--shadow-footer-cta);
+}
+
+.status-dot-glow {
+  background-color: var(--color-status-available);
+  box-shadow: 0 0 0 4px var(--color-status-available-glow);
+}
+
+/* ==========================================================================
+   MARQUEE & EDGE FADE ANIMATIONS
+   ========================================================================== */
+
+.edge-fade-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 12%,
+    black 88%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 12%,
+    black 88%,
+    transparent 100%
+  );
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee-slow {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 42s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee,
+.marquee-wrapper:hover .animate-marquee-slow {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-slow {
+    animation: none;
+  }
+}
