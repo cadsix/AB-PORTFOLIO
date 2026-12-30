@@ -17,10 +17,10 @@ export function AboutHeroSection() {
   ];
 
   return (
-    <section className="pb-16 pt-14 sm:pb-20 sm:pt-20">
+    <section className="pb-20 pt-24 sm:pb-28 sm:pt-36">
       <Container>
         <MotionReveal>
-          <h1 className="max-w-[920px] text-[36px] font-medium leading-[1.2] tracking-[-0.02em] text-ink-primary sm:text-[50px] lg:text-[58px]">
+          <h1 className="max-w-[980px] text-[34px] font-medium leading-[1.22] tracking-[-0.02em] text-ink-primary sm:text-[44px] lg:text-[50px]">
             {ABOUT_HERO.headlineLines.map((line) => (
               <span key={line} className="block">
                 {line}
@@ -28,31 +28,29 @@ export function AboutHeroSection() {
             ))}
           </h1>
         </MotionReveal>
-      </Container>
 
-      {/* Grayscale Personal Photo Marquee */}
-      <div className="marquee-wrapper edge-fade-mask mx-auto mt-12 max-w-[1440px] overflow-hidden sm:mt-16">
-        <div className="animate-marquee-slow gap-5 py-2">
-          {marqueePhotos.map((photo, index) => (
-            <figure
-              key={`${photo.id}-${index}`}
-              className="relative aspect-[4/3] w-[240px] shrink-0 overflow-hidden rounded-[16px] bg-surface-card sm:w-[290px]"
-            >
-              <Image
-                src={photo.src}
-                alt={photo.alt}
-                fill
-                sizes="290px"
-                className="object-cover grayscale transition-transform duration-500 hover:scale-105"
-              />
-            </figure>
-          ))}
+        {/* Grayscale Personal Photo Marquee (contained within main column) */}
+        <div className="marquee-wrapper edge-fade-mask mt-14 overflow-hidden sm:mt-20">
+          <div className="animate-marquee-slow gap-16 py-2 sm:gap-24">
+            {marqueePhotos.map((photo, index) => (
+              <figure
+                key={`${photo.id}-${index}`}
+                className="relative h-[160px] w-[215px] shrink-0 overflow-hidden rounded-[12px] bg-surface-card"
+              >
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  fill
+                  sizes="215px"
+                  className="object-cover grayscale transition-transform duration-500 hover:scale-105"
+                />
+              </figure>
+            ))}
+          </div>
         </div>
-      </div>
 
-      {/* 3-Column Quick Facts Row */}
-      <Container className="mt-10 sm:mt-12">
-        <MotionReveal delay={0.08}>
+        {/* 3-Column Quick Facts Row */}
+        <MotionReveal delay={0.08} className="mt-16 sm:mt-24">
           <div className="grid grid-cols-1 gap-8 text-center sm:grid-cols-3">
             {ABOUT_QUICK_FACTS.map((fact) => (
               <div key={fact.label} className="flex flex-col items-center gap-2">

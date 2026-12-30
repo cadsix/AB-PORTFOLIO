@@ -92,46 +92,23 @@ export function HeroAppIcon({ index }: { index: number }) {
 export function FooterIdeaIcon() {
   return (
     <div className="flex h-[82px] w-[82px] shrink-0 items-center justify-center rounded-[18px] bg-surface-card">
-      <svg width="54" height="54" viewBox="0 0 42 42" fill="none" aria-hidden="true">
-        <rect
-          x="4"
-          y="4"
-          width="34"
-          height="34"
-          rx="9"
-          fill="var(--color-footer-icon-bg)"
+      <svg width="46" height="46" viewBox="0 0 46 46" fill="none" aria-hidden="true">
+        {/* Stacked colorful vertical stem forming the stylized 'P' mark */}
+        <path
+          d="M9 12C9 8.68629 11.6863 6 15 6H21V14H9V12Z"
+          fill="var(--color-brand-olive-gold)"
         />
-        <rect
-          x="9"
-          y="10"
-          width="11"
-          height="14"
-          rx="3"
-          fill="var(--color-footer-icon-rose)"
+        <rect x="9" y="15" width="12" height="8" fill="var(--color-footer-icon-rose)" />
+        <rect x="9" y="24" width="12" height="8" fill="var(--color-footer-icon-amber)" />
+        <path
+          d="M9 33H21V40H15C11.6863 40 9 37.3137 9 34V33Z"
+          fill="var(--color-plane-mid)"
         />
-        <rect
-          x="22"
-          y="10"
-          width="11"
-          height="9"
-          rx="3"
-          fill="var(--color-footer-icon-amber)"
-        />
-        <rect
-          x="22"
-          y="21"
-          width="11"
-          height="11"
-          rx="3"
+        {/* Soft pastel right lobe of the 'P' */}
+        <path
+          d="M23 6H29C34.5228 6 39 10.4772 39 16C39 21.5228 34.5228 26 29 26H23V6Z"
           fill="var(--color-footer-icon-lavender)"
-        />
-        <rect
-          x="9"
-          y="26"
-          width="11"
-          height="6"
-          rx="3"
-          fill="var(--color-ink-quote-mark)"
+          opacity="0.7"
         />
       </svg>
     </div>

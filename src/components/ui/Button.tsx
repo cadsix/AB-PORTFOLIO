@@ -34,7 +34,7 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   secondary:
     "h-12 rounded-full border border-action-secondary-border bg-transparent px-4 text-[17px] font-medium leading-[1.2] tracking-[-0.02em] text-action-secondary-fg hover:bg-action-secondary-hover active:scale-[0.98]",
   footer:
-    "footer-cta-surface h-[72px] min-w-[240px] rounded-[12px] px-10 text-[18px] font-medium leading-[1.2] tracking-[-0.02em] hover:opacity-95 active:scale-[0.98]",
+    "footer-cta-surface h-[72px] min-w-[244px] rounded-[12px] px-10 text-[21px] font-medium leading-[1.2] tracking-[-0.01em] hover:opacity-95 active:scale-[0.98]",
 };
 
 export function Button({

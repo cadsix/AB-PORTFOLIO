@@ -27,14 +27,14 @@ export function ExperienceSection() {
             </p>
           </MotionReveal>
 
-          <div className="mt-8 space-y-12 sm:space-y-14">
+          <div className="mt-10 space-y-16 sm:space-y-24">
             {WORK_EXPERIENCE.map((item) => (
               <MotionReveal key={item.id}>
-                <article className="border-b border-border-subtle pb-10 last:border-b-0 last:pb-0">
+                <article>
                   <span className="text-[14px] font-normal text-ink-muted">
                     {item.period}
                   </span>
-                  <h3 className="mt-2 text-[26px] font-medium leading-[1.2] tracking-[-0.02em] text-ink-primary sm:text-[32px]">
+                  <h3 className="mt-2.5 text-[28px] font-medium leading-[1.2] tracking-[-0.02em] text-ink-primary sm:text-[34px]">
                     {item.projectTitle}
                   </h3>
                   <p className="mt-2 text-[14px] font-normal text-ink-muted">

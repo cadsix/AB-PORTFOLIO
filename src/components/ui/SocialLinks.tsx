@@ -62,7 +62,7 @@ export function SocialLinks({
         className
       )}
     >
-      <span className="text-[13px] font-medium uppercase tracking-[0.06em] text-ink-primary sm:text-[14px]">
+      <span className="text-[13px] font-normal uppercase tracking-[-0.01em] text-ink-primary sm:text-[14px]">
         {label}
       </span>
       <div className="flex items-center gap-3.5">
