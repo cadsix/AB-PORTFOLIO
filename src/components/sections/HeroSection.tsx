@@ -44,7 +44,7 @@ export function HeroSection() {
   };
 
   return (
-    <section className="pb-20 pt-14 sm:pb-28 sm:pt-20">
+    <section className="pb-20 pt-20 sm:pb-28 sm:pt-28">
       <Container>
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -52,7 +52,7 @@ export function HeroSection() {
           transition={{ duration: 0.6, ease: SMOOTH_EASE }}
           className="flex flex-col items-center text-center"
         >
-          {/* Auto-Playing App Icon Slideshow */}
+          {/* Auto-Playing App Icon Slideshow (frameless on canvas) */}
           <motion.button
             type="button"
             onClick={() => setIconIndex((prev) => (prev + 1) % ICON_COUNT)}
@@ -60,7 +60,7 @@ export function HeroSection() {
             onMouseLeave={() => setIconPaused(false)}
             whileTap={{ scale: 0.9 }}
             aria-label="Cycle featured app icon"
-            className="relative mb-7 flex h-16 w-16 cursor-pointer items-center justify-center overflow-hidden rounded-[16px] border border-border-subtle bg-surface-subtle shadow-sm"
+            className="relative mb-7 flex h-12 w-12 cursor-pointer items-center justify-center overflow-hidden bg-transparent"
           >
             <AnimatePresence mode="wait">
               <motion.span
@@ -177,7 +177,7 @@ export function HeroSection() {
           <SocialLinks
             label={HERO_CTA.sayHelloLabel}
             align="center"
-            className="mt-7"
+            className="mt-24 sm:mt-44"
           />
         </motion.div>
       </Container>

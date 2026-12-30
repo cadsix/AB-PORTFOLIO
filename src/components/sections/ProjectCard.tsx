@@ -12,7 +12,7 @@ interface ProjectCardProps {
 
 export function ProjectCard({ project, priority = false }: ProjectCardProps) {
   const visualContent = (
-    <div className="group relative mt-4 aspect-[16/10] w-full overflow-hidden rounded-[24px] bg-surface-subtle">
+    <div className="group relative mt-5 aspect-[16/10] w-full overflow-hidden rounded-[26px] bg-surface-subtle">
       <Image
         src={project.imageSrc}
         alt={project.imageAlt}
@@ -78,13 +78,13 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
         </div>
 
         {/* Outlined 2-Column Metrics Container */}
-        <div className="mt-6 grid grid-cols-1 gap-6 rounded-[16px] border border-border-subtle bg-surface-elevated p-5 sm:grid-cols-2 sm:gap-10 sm:px-7 sm:py-6">
+        <div className="mt-6 grid grid-cols-1 gap-6 rounded-[20px] border border-border-card bg-surface-elevated p-6 sm:grid-cols-[1.55fr_1fr] sm:gap-10 sm:px-8 sm:py-7">
           {project.metrics.map((metric) => (
             <div key={metric.value} className="flex flex-col gap-1.5">
-              <p className="text-[20px] font-medium leading-[1.2] tracking-[-0.02em] text-ink-primary sm:text-[24px]">
+              <p className="text-[22px] font-medium leading-[1.2] tracking-[-0.02em] text-ink-primary sm:text-[24px]">
                 {metric.value}
               </p>
-              <p className="text-[15px] font-normal leading-[1.3] tracking-[-0.02em] text-ink-secondary">
+              <p className="text-[15px] font-normal leading-[1.35] tracking-[-0.01em] text-ink-primary/85">
                 {metric.description}
               </p>
             </div>

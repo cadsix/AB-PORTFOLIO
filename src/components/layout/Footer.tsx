@@ -29,11 +29,11 @@ export function Footer() {
 
           {/* Middle Row: Description + Drop a Message CTA with Paper Plane */}
           <div className="mt-10 flex flex-col items-start justify-between gap-10 sm:mt-12 sm:flex-row sm:items-center">
-            <p className="max-w-[360px] text-[16px] font-normal leading-[1.5] text-ink-secondary">
+            <p className="max-w-[380px] text-[16px] font-normal leading-[1.5] text-ink-primary">
               {FOOTER_CONTENT.description}
             </p>
 
-            <div className="relative pb-12 sm:pb-14">
+            <div className="relative pb-16 sm:pb-20">
               <Button variant="footer" href={FOOTER_CONTENT.ctaHref} external>
                 {FOOTER_CONTENT.ctaLabel}
               </Button>
@@ -46,7 +46,7 @@ export function Footer() {
                   repeat: Infinity,
                   ease: "easeInOut",
                 }}
-                className="pointer-events-none absolute -bottom-1 -left-10"
+                className="pointer-events-none absolute -bottom-2 -left-16"
               >
                 <FooterPaperPlaneGraphic />
               </motion.div>

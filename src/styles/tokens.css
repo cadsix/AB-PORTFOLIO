@@ -11,22 +11,24 @@
   --color-surface-elevated: #ffffff;
   --color-surface-card: #f3f3f3;
   --color-surface-subtle: #f7f7f8;
-  --color-surface-nav-start: rgba(196, 192, 192, 0.4);
-  --color-surface-nav-end: rgba(196, 192, 192, 0.2);
+  --color-surface-nav-start: rgba(235, 235, 237, 0.78);
+  --color-surface-nav-end: rgba(235, 235, 237, 0.62);
 
   /* ---- Ink / Typography Colors ---- */
   --color-ink-primary: #181d27;
   --color-ink-strong: #000000;
   --color-ink-secondary: #4f4f4f;
   --color-ink-muted: #636363;
-  --color-ink-quote-mark: #c8c8c8;
+  --color-ink-quote-mark: #b5b5b5;
   --color-ink-inverse: #ffffff;
 
   /* ---- Borders & Dividers ---- */
   --color-border-subtle: #e5e7eb;
+  --color-border-card: #dcdcdc;
+  --color-border-dashed: #cccccc;
   --color-border-default: #d9d9d9;
   --color-border-strong: #000000;
-  --color-border-glass: rgba(255, 255, 255, 0.45);
+  --color-border-glass: #e5e5e5;
 
   /* ---- Interactive / Button Tokens ---- */
   --color-action-primary-bg: #000000;
@@ -58,7 +60,7 @@
   --color-brand-figma-purple: #a259ff;
   --color-brand-figma-blue: #1abcfe;
   --color-brand-figma-green: #0acf83;
-  --color-brand-webflow: #146ef5;
+  --color-brand-webflow: #4353ff;
   --color-brand-jira-light: #2684ff;
   --color-brand-jira-dark: #0052cc;
   --color-brand-slack-blue: #36c5f0;
@@ -81,15 +83,15 @@
   --radius-pill: 9999px;
 
   /* ---- Layout Widths ---- */
-  --container-max: 1120px;
+  --container-max: 1152px;
   --container-nav: 848px;
   --container-hero-copy: 672px;
 
   /* ---- Shadows ---- */
-  --shadow-nav: 0 4px 24px rgba(0, 0, 0, 0.04);
+  --shadow-nav: 0 1px 2px rgba(0, 0, 0, 0.03);
   --shadow-icon: 0 2px 12px rgba(24, 29, 39, 0.06);
   --shadow-card-hover: 0 16px 40px rgba(24, 29, 39, 0.08);
-  --shadow-footer-cta: 0 8px 24px rgba(0, 0, 0, 0.14);
+  --shadow-footer-cta: none;
 
   /* ---- Gradients ---- */
   --gradient-nav-glass: linear-gradient(

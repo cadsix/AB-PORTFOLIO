@@ -8,7 +8,7 @@ interface ContainerProps {
 }
 
 const SIZE_CLASSES: Record<NonNullable<ContainerProps["size"]>, string> = {
-  default: "max-w-[1120px]",
+  default: "max-w-[1152px]",
   narrow: "max-w-[848px]",
   nav: "max-w-[848px]",
 };

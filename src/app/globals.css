@@ -28,6 +28,8 @@
 
   /* Borders */
   --color-border-subtle: var(--color-border-subtle);
+  --color-border-card: var(--color-border-card);
+  --color-border-dashed: var(--color-border-dashed);
   --color-border-default: var(--color-border-default);
   --color-border-strong: var(--color-border-strong);
 
@@ -73,8 +75,8 @@ body {
 
 .nav-glass-pill {
   background: var(--gradient-nav-glass);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
   box-shadow: var(--shadow-nav);
   border: 1px solid var(--color-border-glass);
 }

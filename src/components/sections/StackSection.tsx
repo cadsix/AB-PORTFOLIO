@@ -14,13 +14,13 @@ export function StackSection() {
           <h2 className="text-[32px] font-medium leading-[1.2] tracking-[-0.02em] text-ink-primary sm:text-[40px]">
             {STACK_HEADER.heading}
           </h2>
-          <p className="mt-2.5 text-[16px] font-normal leading-[1.4] text-ink-secondary">
+          <p className="mt-2.5 text-[16px] font-normal leading-[1.4] text-ink-primary">
             {STACK_HEADER.subtitle}
           </p>
         </MotionReveal>
 
         <MotionReveal delay={0.08}>
-          <div className="mx-auto mt-12 grid max-w-[780px] grid-cols-1 gap-x-20 gap-y-7 sm:mt-14 sm:grid-cols-2 sm:gap-y-9">
+          <div className="mx-auto mt-14 grid max-w-[980px] grid-cols-1 gap-y-10 sm:mt-16 sm:grid-cols-2 sm:gap-x-36 sm:gap-y-14 lg:gap-x-48">
             {STACK_ITEMS.map((item) => (
               <a
                 key={item.id}

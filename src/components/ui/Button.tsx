@@ -30,11 +30,11 @@ export type ButtonProps = LinkButtonProps | NativeButtonProps;
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary:
-    "h-12 rounded-full bg-action-primary px-6 text-[18px] font-medium leading-[1.2] tracking-[-0.02em] text-action-primary-fg hover:bg-action-primary-hover active:scale-[0.98]",
+    "h-12 rounded-full bg-action-primary px-5 text-[17px] font-medium leading-[1.2] tracking-[-0.02em] text-action-primary-fg hover:bg-action-primary-hover active:scale-[0.98]",
   secondary:
-    "h-12 rounded-full border border-action-secondary-border bg-transparent px-4 text-[18px] font-medium leading-[1.2] tracking-[-0.02em] text-action-secondary-fg hover:bg-action-secondary-hover active:scale-[0.98]",
+    "h-12 rounded-full border border-action-secondary-border bg-transparent px-4 text-[17px] font-medium leading-[1.2] tracking-[-0.02em] text-action-secondary-fg hover:bg-action-secondary-hover active:scale-[0.98]",
   footer:
-    "footer-cta-surface rounded-[12px] px-8 py-5 text-[18px] font-medium leading-[1.2] tracking-[-0.02em] hover:opacity-95 active:scale-[0.98]",
+    "footer-cta-surface h-[72px] min-w-[240px] rounded-[12px] px-10 text-[18px] font-medium leading-[1.2] tracking-[-0.02em] hover:opacity-95 active:scale-[0.98]",
 };
 
 export function Button({

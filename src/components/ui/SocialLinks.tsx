@@ -10,8 +10,8 @@ interface SocialLinksProps {
 function LinkedInIcon() {
   return (
     <svg
-      width="20"
-      height="20"
+      width="24"
+      height="24"
       viewBox="0 0 24 24"
       fill="none"
       aria-hidden="true"
@@ -22,7 +22,7 @@ function LinkedInIcon() {
         r="10.5"
         stroke="currentColor"
         strokeWidth="1.25"
-        opacity="0.35"
+        opacity="0.4"
       />
       <path
         d="M8.6 10.4V16M8.6 7.8V7.85M11.6 16V12.8C11.6 11.4 12.6 10.4 13.9 10.4C15.1 10.4 15.8 11.2 15.8 12.6V16M11.6 10.4V16"
@@ -38,8 +38,8 @@ function LinkedInIcon() {
 function XIcon() {
   return (
     <svg
-      width="17"
-      height="17"
+      width="19"
+      height="19"
       viewBox="0 0 24 24"
       fill="currentColor"
       aria-hidden="true"
@@ -57,15 +57,15 @@ export function SocialLinks({
   return (
     <div
       className={cn(
-        "flex items-center gap-4 text-ink-secondary",
+        "flex items-center gap-5 text-ink-primary",
         align === "center" ? "justify-center" : "justify-start",
         className
       )}
     >
-      <span className="text-[12px] font-medium uppercase tracking-[0.08em] text-ink-muted">
+      <span className="text-[13px] font-medium uppercase tracking-[0.06em] text-ink-primary sm:text-[14px]">
         {label}
       </span>
-      <div className="flex items-center gap-3">
+      <div className="flex items-center gap-3.5">
         {SOCIAL_LINKS.map((item) => (
           <a
             key={item.id}
@@ -73,7 +73,7 @@ export function SocialLinks({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={item.label}
-            className="inline-flex h-8 w-8 items-center justify-center rounded-full text-ink-primary transition-transform duration-200 hover:-translate-y-0.5 hover:text-ink-strong"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full text-ink-primary transition-transform duration-200 hover:-translate-y-0.5 hover:text-ink-strong"
           >
             {item.id === "linkedin" ? <LinkedInIcon /> : <XIcon />}
           </a>

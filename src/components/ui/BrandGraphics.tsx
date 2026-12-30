@@ -91,8 +91,8 @@ export function HeroAppIcon({ index }: { index: number }) {
 
 export function FooterIdeaIcon() {
   return (
-    <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-[16px] border border-border-subtle bg-surface-subtle shadow-sm">
-      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+    <div className="flex h-[82px] w-[82px] shrink-0 items-center justify-center rounded-[18px] bg-surface-card">
+      <svg width="54" height="54" viewBox="0 0 42 42" fill="none" aria-hidden="true">
         <rect
           x="4"
           y="4"
@@ -141,12 +141,12 @@ export function FooterIdeaIcon() {
 export function FooterPaperPlaneGraphic() {
   return (
     <svg
-      width="56"
-      height="56"
+      width="76"
+      height="76"
       viewBox="0 0 64 64"
       fill="none"
       aria-hidden="true"
-      className="select-none drop-shadow-sm"
+      className="select-none"
     >
       <path
         d="M54 10L10 28L27 35L54 10Z"

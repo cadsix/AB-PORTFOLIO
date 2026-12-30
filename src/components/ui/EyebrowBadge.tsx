@@ -9,15 +9,21 @@ export function EyebrowBadge({ label, className }: EyebrowBadgeProps) {
   return (
     <div
       className={cn(
-        "inline-flex items-center gap-2.5 rounded-full border border-border-subtle bg-surface-elevated px-4 py-1.5 text-[15px] font-normal leading-[1.2] text-ink-primary",
+        "flex flex-col items-center",
         className
       )}
     >
       <span
-        className="h-2 w-2 rounded-full bg-ink-strong"
+        className="mb-4 block w-[180px] border-t border-dashed border-border-dashed"
         aria-hidden="true"
       />
-      <span>{label}</span>
+      <div className="inline-flex items-center gap-2.5 text-[16px] font-normal leading-[1.2] text-ink-primary">
+        <span
+          className="h-2 w-2 rounded-full bg-ink-strong"
+          aria-hidden="true"
+        />
+        <span>{label}</span>
+      </div>
     </div>
   );
 }
