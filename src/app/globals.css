@@ -45,6 +45,7 @@
   --color-dot-active: var(--color-dot-active);
   --color-dot-inactive: var(--color-dot-inactive);
   --color-status-available: var(--color-status-available);
+  --color-link-accent: var(--color-brand-webflow);
 
   /* Radii */
   --radius-card: var(--radius-lg);

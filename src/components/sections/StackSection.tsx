@@ -22,12 +22,9 @@ export function StackSection() {
         <MotionReveal delay={0.08}>
           <div className="mx-auto mt-14 grid max-w-[980px] grid-cols-1 gap-y-10 sm:mt-16 sm:grid-cols-2 sm:gap-x-36 sm:gap-y-14 lg:gap-x-48">
             {STACK_ITEMS.map((item) => (
-              <a
+              <div
                 key={item.id}
-                href={item.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center justify-between gap-4 rounded-xl py-1.5 transition-opacity hover:opacity-85"
+                className="group flex cursor-default items-center justify-between gap-4 py-1.5"
               >
                 <div className="flex items-center gap-4">
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center">
@@ -45,9 +42,9 @@ export function StackSection() {
 
                 <ArrowRight
                   size={18}
-                  className="shrink-0 text-ink-muted transition-transform duration-200 group-hover:translate-x-1 group-hover:text-ink-primary"
+                  className="shrink-0 text-ink-muted transition-all duration-200 group-hover:-rotate-45 group-hover:text-ink-strong"
                 />
-              </a>
+              </div>
             ))}
           </div>
         </MotionReveal>

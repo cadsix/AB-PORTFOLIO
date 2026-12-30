@@ -89,6 +89,21 @@ export function HeroAppIcon({ index }: { index: number }) {
   );
 }
 
+/**
+ * Stacked black bricks emblem shown in Hero State 3 ("For Engineers").
+ */
+export function HeroEngineerBricksIcon() {
+  return (
+    <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+      <rect x="6" y="7" width="14" height="8" rx="1.5" fill="var(--color-ink-strong)" />
+      <rect x="22" y="7" width="14" height="8" rx="1.5" fill="var(--color-ink-strong)" />
+      <rect x="11" y="17" width="20" height="8" rx="1.5" fill="var(--color-ink-strong)" />
+      <rect x="6" y="27" width="14" height="8" rx="1.5" fill="var(--color-ink-strong)" />
+      <rect x="22" y="27" width="14" height="8" rx="1.5" fill="var(--color-ink-strong)" />
+    </svg>
+  );
+}
+
 export function FooterIdeaIcon() {
   return (
     <div className="flex h-[82px] w-[82px] shrink-0 items-center justify-center rounded-[18px] bg-surface-card">

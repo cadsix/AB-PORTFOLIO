@@ -87,13 +87,42 @@ export interface CaseStudyMeta {
   year: string;
 }
 
-export interface CaseStudySection {
-  id: string;
-  eyebrow?: string;
-  heading: string;
-  paragraphs: string[];
-  highlights?: { title: string; body: string }[];
-}
+export type CaseStudyBlock =
+  | {
+      type: "prose";
+      id: string;
+      heading?: string;
+      paragraphs: string[];
+      emphasisLine?: string;
+      showStoreBadges?: boolean;
+      subBlocks?: { heading: string; body: string }[];
+    }
+  | {
+      type: "bullets";
+      id: string;
+      heading: string;
+      items: string[];
+    }
+  | {
+      type: "showcase";
+      id: string;
+      imageSrc: string;
+      imageAlt: string;
+      captionLabel: string;
+    }
+  | {
+      type: "research-diagram";
+      id: string;
+    }
+  | {
+      type: "process-card";
+      id: string;
+    }
+  | {
+      type: "next-project-badge";
+      id: string;
+      label: string;
+    };
 
 export interface CaseStudy {
   slug: string;
@@ -104,6 +133,5 @@ export interface CaseStudy {
   heroImageAlt: string;
   scopeTags: string[];
   meta: CaseStudyMeta;
-  sections: CaseStudySection[];
-  metrics: [ProjectMetric, ProjectMetric];
+  blocks: CaseStudyBlock[];
 }

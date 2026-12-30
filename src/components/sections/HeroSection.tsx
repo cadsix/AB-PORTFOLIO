@@ -19,7 +19,10 @@ import { cn } from "@/lib/cn";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { SocialLinks } from "@/components/ui/SocialLinks";
-import { HeroAppIcon } from "@/components/ui/BrandGraphics";
+import {
+  HeroAppIcon,
+  HeroEngineerBricksIcon,
+} from "@/components/ui/BrandGraphics";
 
 const ICON_COUNT = 3;
 const ICON_INTERVAL_MS = 1500;
@@ -52,7 +55,7 @@ export function HeroSection() {
           transition={{ duration: 0.6, ease: SMOOTH_EASE }}
           className="flex flex-col items-center text-center"
         >
-          {/* Auto-Playing App Icon Slideshow (frameless on canvas) */}
+          {/* Top Icon: Auto-playing carousel (State 1), Olive Badge (State 2), Stacked Bricks (State 3) */}
           <motion.button
             type="button"
             onClick={() => setIconIndex((prev) => (prev + 1) % ICON_COUNT)}
@@ -60,19 +63,50 @@ export function HeroSection() {
             onMouseLeave={() => setIconPaused(false)}
             whileTap={{ scale: 0.9 }}
             aria-label="Cycle featured app icon"
-            className="relative mb-7 flex h-12 w-12 cursor-pointer items-center justify-center overflow-hidden bg-transparent"
+            className={cn(
+              "relative mb-7 flex cursor-pointer items-center justify-center overflow-hidden transition-all duration-300",
+              activePersona.id === "recruiters"
+                ? "h-14 w-14 rounded-[16px] bg-surface-card"
+                : "h-12 w-12 bg-transparent"
+            )}
           >
             <AnimatePresence mode="wait">
-              <motion.span
-                key={iconIndex}
-                initial={{ opacity: 0, y: 18, scale: 0.85 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0, y: -18, scale: 0.85 }}
-                transition={HERO_ICON_SPRING}
-                className="flex items-center justify-center"
-              >
-                <HeroAppIcon index={iconIndex} />
-              </motion.span>
+              {activePersona.id === "everyone" && (
+                <motion.span
+                  key={`carousel-${iconIndex}`}
+                  initial={{ opacity: 0, y: 18, scale: 0.85 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, y: -18, scale: 0.85 }}
+                  transition={HERO_ICON_SPRING}
+                  className="flex items-center justify-center"
+                >
+                  <HeroAppIcon index={iconIndex} />
+                </motion.span>
+              )}
+              {activePersona.id === "recruiters" && (
+                <motion.span
+                  key="recruiters-icon"
+                  initial={{ opacity: 0, scale: 0.88 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.88 }}
+                  transition={HERO_ICON_SPRING}
+                  className="flex items-center justify-center"
+                >
+                  <HeroAppIcon index={0} />
+                </motion.span>
+              )}
+              {activePersona.id === "engineers" && (
+                <motion.span
+                  key="engineers-icon"
+                  initial={{ opacity: 0, scale: 0.88 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.88 }}
+                  transition={HERO_ICON_SPRING}
+                  className="flex items-center justify-center"
+                >
+                  <HeroEngineerBricksIcon />
+                </motion.span>
+              )}
             </AnimatePresence>
           </motion.button>
 
@@ -99,14 +133,14 @@ export function HeroSection() {
                       {HERO_ENGINEER_LINKS.prefix}
                       <Link
                         href={HERO_ENGINEER_LINKS.siteHref}
-                        className="underline decoration-border-default underline-offset-4 transition-colors hover:decoration-ink-primary"
+                        className="text-link-accent underline decoration-link-accent/60 underline-offset-4 transition-opacity hover:opacity-75"
                       >
                         {HERO_ENGINEER_LINKS.siteLabel}
                       </Link>
                       {HERO_ENGINEER_LINKS.middle}
                       <Link
                         href={HERO_ENGINEER_LINKS.oneHref}
-                        className="underline decoration-border-default underline-offset-4 transition-colors hover:decoration-ink-primary"
+                        className="text-link-accent underline decoration-link-accent/60 underline-offset-4 transition-opacity hover:opacity-75"
                       >
                         {HERO_ENGINEER_LINKS.oneLabel}
                       </Link>
@@ -115,7 +149,7 @@ export function HeroSection() {
                         href={HERO_ENGINEER_LINKS.tooHref}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="underline decoration-border-default underline-offset-4 transition-colors hover:decoration-ink-primary"
+                        className="text-link-accent underline decoration-link-accent/60 underline-offset-4 transition-opacity hover:opacity-75"
                       >
                         {HERO_ENGINEER_LINKS.tooLabel}
                       </a>
